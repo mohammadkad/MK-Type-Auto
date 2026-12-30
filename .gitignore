@@ -1,0 +1,8 @@
+*.exe
+*.exe.gz
+*.zip
+models/
+MK-Type-Auto.json
+*.json.bad
+learned.json
+mywords.txt
